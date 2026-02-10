@@ -12,7 +12,7 @@
             margin: 0;
             font-family: Arial, sans-serif;
             background-color: #ffd6e8; /* baby pink */
-            background-image: url("download.jpg");
+            background-image: url("kitten.jpg");
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
